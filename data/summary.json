@@ -82,10 +82,10 @@
     "threshold_t": 2.36,
     "trades": 20
   },
-  "generated_at": "2026-12-03T08:05:45+09:00",
+  "generated_at": "2026-12-03T09:03:28+09:00",
   "horizon_hours": 72,
   "last_run": {
-    "at": "2026-12-03T08:05:45+09:00",
+    "at": "2026-12-03T09:03:28+09:00",
     "failed_pairs": []
   },
   "legacy": {
@@ -144,43 +144,11 @@
       }
     }
   },
-  "made": 3948,
-  "made_all_models": 3968,
+  "made": 3950,
+  "made_all_models": 3970,
   "model": "tsmom-vote-v2",
   "open_positions": [],
   "pending": [
-    {
-      "base_price": 9575636.0,
-      "confidence": null,
-      "direction": "down",
-      "id": "btc_jpy-1795993200000",
-      "made_at": "2026-11-30T09:05:11+09:00",
-      "model": "tsmom-vote-v2",
-      "pair": "btc_jpy",
-      "reason": {
-        "r14d_pct": -8.3667,
-        "r28d_pct": -22.3182,
-        "r7d_pct": -1.4406,
-        "votes": -3
-      },
-      "target_at": "2026-12-03T08:00:00+09:00"
-    },
-    {
-      "base_price": 264223.0,
-      "confidence": null,
-      "direction": "down",
-      "id": "eth_jpy-1795993200000",
-      "made_at": "2026-11-30T09:05:11+09:00",
-      "model": "tsmom-vote-v2",
-      "pair": "eth_jpy",
-      "reason": {
-        "r14d_pct": -10.0386,
-        "r28d_pct": -26.1947,
-        "r7d_pct": -3.4491,
-        "votes": -3
-      },
-      "target_at": "2026-12-03T08:00:00+09:00"
-    },
     {
       "base_price": 9596472.0,
       "confidence": null,
@@ -276,15 +244,47 @@
         "votes": -3
       },
       "target_at": "2026-12-03T11:00:00+09:00"
+    },
+    {
+      "base_price": 9638840.0,
+      "confidence": null,
+      "direction": "down",
+      "id": "btc_jpy-1796007600000",
+      "made_at": "2026-11-30T13:05:14+09:00",
+      "model": "tsmom-vote-v2",
+      "pair": "btc_jpy",
+      "reason": {
+        "r14d_pct": -7.3367,
+        "r28d_pct": -22.2674,
+        "r7d_pct": -1.0491,
+        "votes": -3
+      },
+      "target_at": "2026-12-03T12:00:00+09:00"
+    },
+    {
+      "base_price": 267251.0,
+      "confidence": null,
+      "direction": "down",
+      "id": "eth_jpy-1796007600000",
+      "made_at": "2026-11-30T13:05:14+09:00",
+      "model": "tsmom-vote-v2",
+      "pair": "eth_jpy",
+      "reason": {
+        "r14d_pct": -8.4832,
+        "r28d_pct": -26.6306,
+        "r7d_pct": -2.996,
+        "votes": -3
+      },
+      "target_at": "2026-12-03T12:00:00+09:00"
     }
   ],
   "predictions": {
     "all": {
-      "down_hit_rate": 66.54,
-      "down_judged": 2720,
+      "down_hit_rate": 66.53,
+      "down_judged": 2722,
       "hit_rate": 61.17,
-      "hits": 2327,
-      "judged": 3804,
+      "hits": 2328,
+      "judged": 3806,
       "nonoverlap_hit_rate": 55.56,
       "nonoverlap_judged": 54,
       "passed": 0,
@@ -304,12 +304,12 @@
       "up_judged": 6
     },
     "last_7d": {
-      "down_hit_rate": 52.41,
+      "down_hit_rate": 52.11,
       "down_judged": 332,
-      "hit_rate": 52.41,
-      "hits": 174,
+      "hit_rate": 52.11,
+      "hits": 173,
       "judged": 332,
-      "nonoverlap_hit_rate": 66.67,
+      "nonoverlap_hit_rate": 50.0,
       "nonoverlap_judged": 6,
       "passed": 0,
       "up_hit_rate": null,
@@ -317,11 +317,11 @@
     },
     "per_pair": {
       "btc_jpy": {
-        "down_hit_rate": 63.84,
-        "down_judged": 1358,
-        "hit_rate": 58.46,
-        "hits": 1112,
-        "judged": 1902,
+        "down_hit_rate": 63.87,
+        "down_judged": 1359,
+        "hit_rate": 58.49,
+        "hits": 1113,
+        "judged": 1903,
         "nonoverlap_hit_rate": 55.56,
         "nonoverlap_judged": 27,
         "passed": 0,
@@ -329,11 +329,11 @@
         "up_judged": 544
       },
       "eth_jpy": {
-        "down_hit_rate": 69.24,
-        "down_judged": 1362,
-        "hit_rate": 63.88,
+        "down_hit_rate": 69.19,
+        "down_judged": 1363,
+        "hit_rate": 63.85,
         "hits": 1215,
-        "judged": 1902,
+        "judged": 1903,
         "nonoverlap_hit_rate": 55.56,
         "nonoverlap_judged": 27,
         "passed": 0,
