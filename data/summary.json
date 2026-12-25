@@ -29,20 +29,20 @@
     ]
   },
   "capital": {
-    "change_pct": -1.53,
+    "change_pct": -1.122,
     "max_drawdown_pct": 3.591,
-    "now": 984704,
+    "now": 988778,
     "start": 1000000
   },
   "execution": {
-    "gap_pct_max": 0.451,
-    "gap_pct_median": 0.1052,
+    "gap_pct_max": 0.4747,
+    "gap_pct_median": 0.1122,
     "late_minutes_max": 5,
     "late_minutes_median": 5,
-    "n": 22
+    "n": 23
   },
   "gate": {
-    "avg_net_pct": -0.2989,
+    "avg_net_pct": -0.106,
     "checkpoints": [
       50,
       100,
@@ -52,13 +52,13 @@
     "cleared": false,
     "per_pair": {
       "btc_jpy": {
-        "avg_net_pct": -0.0033,
+        "avg_net_pct": 0.3731,
         "finished": false,
         "next_checkpoint": 50,
         "passed": false,
-        "sd_pct": 3.9814,
-        "t": -0.003,
-        "trades": 10,
+        "sd_pct": 3.9781,
+        "t": 0.311,
+        "trades": 11,
         "verdicts": []
       },
       "eth_jpy": {
@@ -73,19 +73,19 @@
       }
     },
     "remaining": {
-      "btc_jpy": 40,
+      "btc_jpy": 39,
       "eth_jpy": 38
     },
     "required_trades": 38,
     "required_trades_note": "いちばん近い検査まで、あと何件か（銘柄ごとの残りの最小）。統計の見込みは trading.all.required_trades",
     "rule": "銘柄ごとに、閉じた区間の平均損益（手数料を引いた後）の t 値を、件数が 50・100・200・400 に達したときの4回だけ検査する。t が 2.36 以上なら合格。400件で合格しなければ、このモデルは終わり。",
     "threshold_t": 2.36,
-    "trades": 22
+    "trades": 23
   },
-  "generated_at": "2026-12-26T06:05:42+09:00",
+  "generated_at": "2026-12-26T07:05:42+09:00",
   "horizon_hours": 72,
   "last_run": {
-    "at": "2026-12-26T06:05:42+09:00",
+    "at": "2026-12-26T07:05:42+09:00",
     "failed_pairs": []
   },
   "legacy": {
@@ -144,26 +144,27 @@
       }
     }
   },
-  "made": 5044,
-  "made_all_models": 5064,
+  "made": 5046,
+  "made_all_models": 5066,
   "model": "tsmom-vote-v2",
   "open_positions": [
     {
-      "close_at": "2026-12-26T06:00:00+09:00",
-      "close_t": 1798232400000,
+      "carried_at": "2026-12-26T07:05:14+09:00",
+      "close_at": "2026-12-29T06:00:00+09:00",
+      "close_t": 1798491600000,
       "direction": "up",
-      "entry": 7743047.0,
-      "entry_actual": 7799176.0,
+      "entry": 8075001.0,
+      "entry_actual": 8113332.0,
       "entry_late_minutes": 5,
       "id": "btc_jpy-1797973200000",
       "model": "tsmom-vote-v2",
-      "open_at": "2026-12-23T06:00:00+09:00",
-      "open_t": 1797973200000,
+      "open_at": "2026-12-26T06:00:00+09:00",
+      "open_t": 1798232400000,
       "opened_at": "2026-12-23T07:05:15+09:00",
       "pair": "btc_jpy",
       "quote_ok": true,
       "rule": "long-carry-v3",
-      "seg": 1,
+      "seg": 2,
       "signal_price": 7743047.0
     },
     {
@@ -187,38 +188,6 @@
     }
   ],
   "pending": [
-    {
-      "base_price": 7743047.0,
-      "confidence": null,
-      "direction": "up",
-      "id": "btc_jpy-1797973200000",
-      "made_at": "2026-12-23T07:05:15+09:00",
-      "model": "tsmom-vote-v2",
-      "pair": "btc_jpy",
-      "reason": {
-        "r14d_pct": 1.5605,
-        "r28d_pct": -18.8054,
-        "r7d_pct": 5.8665,
-        "votes": 1
-      },
-      "target_at": "2026-12-26T06:00:00+09:00"
-    },
-    {
-      "base_price": 249801.0,
-      "confidence": null,
-      "direction": "up",
-      "id": "eth_jpy-1797973200000",
-      "made_at": "2026-12-23T07:05:15+09:00",
-      "model": "tsmom-vote-v2",
-      "pair": "eth_jpy",
-      "reason": {
-        "r14d_pct": 8.4804,
-        "r28d_pct": -6.6356,
-        "r7d_pct": 10.4083,
-        "votes": 1
-      },
-      "target_at": "2026-12-26T06:00:00+09:00"
-    },
     {
       "base_price": 7857909.0,
       "confidence": null,
@@ -314,156 +283,188 @@
         "votes": 1
       },
       "target_at": "2026-12-26T09:00:00+09:00"
+    },
+    {
+      "base_price": 7620112.0,
+      "confidence": null,
+      "direction": "down",
+      "id": "btc_jpy-1797987600000",
+      "made_at": "2026-12-23T11:05:13+09:00",
+      "model": "tsmom-vote-v2",
+      "pair": "btc_jpy",
+      "reason": {
+        "r14d_pct": -0.7631,
+        "r28d_pct": -19.2797,
+        "r7d_pct": 5.6282,
+        "votes": -1
+      },
+      "target_at": "2026-12-26T10:00:00+09:00"
+    },
+    {
+      "base_price": 246039.0,
+      "confidence": null,
+      "direction": "up",
+      "id": "eth_jpy-1797987600000",
+      "made_at": "2026-12-23T11:05:13+09:00",
+      "model": "tsmom-vote-v2",
+      "pair": "eth_jpy",
+      "reason": {
+        "r14d_pct": 6.6165,
+        "r28d_pct": -6.82,
+        "r7d_pct": 9.465,
+        "votes": 1
+      },
+      "target_at": "2026-12-26T10:00:00+09:00"
     }
   ],
   "predictions": {
     "all": {
       "down_hit_rate": 62.16,
       "down_judged": 3721,
-      "hit_rate": 58.65,
-      "hits": 2874,
-      "judged": 4900,
+      "hit_rate": 58.67,
+      "hits": 2876,
+      "judged": 4902,
       "nonoverlap_hit_rate": 52.86,
       "nonoverlap_judged": 70,
       "passed": 0,
-      "up_hit_rate": 47.58,
-      "up_judged": 1179
+      "up_hit_rate": 47.67,
+      "up_judged": 1181
     },
     "last_30d": {
-      "down_hit_rate": 50.93,
-      "down_judged": 1337,
+      "down_hit_rate": 50.86,
+      "down_judged": 1335,
       "hit_rate": 50.63,
       "hits": 725,
       "judged": 1432,
       "nonoverlap_hit_rate": 45.0,
       "nonoverlap_judged": 20,
       "passed": 0,
-      "up_hit_rate": 46.32,
-      "up_judged": 95
+      "up_hit_rate": 47.42,
+      "up_judged": 97
     },
     "last_7d": {
-      "down_hit_rate": 15.9,
-      "down_judged": 239,
-      "hit_rate": 24.55,
-      "hits": 82,
+      "down_hit_rate": 16.03,
+      "down_judged": 237,
+      "hit_rate": 25.15,
+      "hits": 84,
       "judged": 334,
       "nonoverlap_hit_rate": 33.33,
       "nonoverlap_judged": 6,
       "passed": 0,
-      "up_hit_rate": 46.32,
-      "up_judged": 95
+      "up_hit_rate": 47.42,
+      "up_judged": 97
     },
     "per_pair": {
       "btc_jpy": {
         "down_hit_rate": 60.65,
         "down_judged": 1906,
-        "hit_rate": 57.18,
-        "hits": 1401,
-        "judged": 2450,
+        "hit_rate": 57.2,
+        "hits": 1402,
+        "judged": 2451,
         "nonoverlap_hit_rate": 54.29,
         "nonoverlap_judged": 35,
         "passed": 0,
-        "up_hit_rate": 45.04,
-        "up_judged": 544
+        "up_hit_rate": 45.14,
+        "up_judged": 545
       },
       "eth_jpy": {
         "down_hit_rate": 63.75,
         "down_judged": 1815,
-        "hit_rate": 60.12,
-        "hits": 1473,
-        "judged": 2450,
+        "hit_rate": 60.14,
+        "hits": 1474,
+        "judged": 2451,
         "nonoverlap_hit_rate": 51.43,
         "nonoverlap_judged": 35,
         "passed": 0,
-        "up_hit_rate": 49.76,
-        "up_judged": 635
+        "up_hit_rate": 49.84,
+        "up_judged": 636
       }
     }
   },
   "rule": "long-carry-v3",
   "trading": {
     "all": {
-      "avg_net_pct": -0.2989,
-      "carried": 15,
+      "avg_net_pct": -0.106,
+      "carried": 16,
       "ci95": [
-        -2.0495,
-        1.4386
+        -1.7961,
+        1.5747
       ],
       "loss_avg_pct": -3.177,
-      "median_net_pct": -0.9436,
-      "payoff": 1.215,
-      "profit_factor": 0.841,
+      "median_net_pct": -0.5322,
+      "payoff": 1.223,
+      "profit_factor": 0.941,
       "required_trades": null,
-      "sd_pct": 4.2809,
-      "sum_net_pct": -6.575,
-      "t": -0.327,
-      "t_raw": -0.32748048971259636,
-      "trades": 22,
-      "trimmed_mean_pct": -0.2691,
-      "win_avg_pct": 3.859,
-      "win_rate": 40.91,
-      "wins": 9
+      "sd_pct": 4.2835,
+      "sum_net_pct": -2.438,
+      "t": -0.119,
+      "t_raw": -0.1186975445036701,
+      "trades": 23,
+      "trimmed_mean_pct": -0.0592,
+      "win_avg_pct": 3.887,
+      "win_rate": 43.48,
+      "wins": 10
     },
     "last_30d": {
-      "avg_net_pct": 0.7349,
-      "carried": 2,
+      "avg_net_pct": 1.869,
+      "carried": 3,
       "ci95": null,
       "loss_avg_pct": -3.477,
-      "median_net_pct": 0.7349,
-      "payoff": 1.423,
-      "profit_factor": 1.423,
-      "required_trades": 366,
-      "sd_pct": 5.9558,
-      "sum_net_pct": 1.47,
-      "t": 0.175,
-      "t_raw": 0.1745025407228,
-      "trades": 2,
-      "trimmed_mean_pct": 0.7349,
-      "win_avg_pct": 4.946,
-      "win_rate": 50.0,
-      "wins": 1
+      "median_net_pct": 4.1371,
+      "payoff": 1.306,
+      "profit_factor": 2.613,
+      "required_trades": 35,
+      "sd_pct": 4.647,
+      "sum_net_pct": 5.607,
+      "t": 0.697,
+      "t_raw": 0.6966160991827115,
+      "trades": 3,
+      "trimmed_mean_pct": 4.1371,
+      "win_avg_pct": 4.542,
+      "win_rate": 66.67,
+      "wins": 2
     },
     "last_7d": {
-      "avg_net_pct": 0.7349,
-      "carried": 2,
+      "avg_net_pct": 1.869,
+      "carried": 3,
       "ci95": null,
       "loss_avg_pct": -3.477,
-      "median_net_pct": 0.7349,
-      "payoff": 1.423,
-      "profit_factor": 1.423,
-      "required_trades": 366,
-      "sd_pct": 5.9558,
-      "sum_net_pct": 1.47,
-      "t": 0.175,
-      "t_raw": 0.1745025407228,
-      "trades": 2,
-      "trimmed_mean_pct": 0.7349,
-      "win_avg_pct": 4.946,
-      "win_rate": 50.0,
-      "wins": 1
+      "median_net_pct": 4.1371,
+      "payoff": 1.306,
+      "profit_factor": 2.613,
+      "required_trades": 35,
+      "sd_pct": 4.647,
+      "sum_net_pct": 5.607,
+      "t": 0.697,
+      "t_raw": 0.6966160991827115,
+      "trades": 3,
+      "trimmed_mean_pct": 4.1371,
+      "win_avg_pct": 4.542,
+      "win_rate": 66.67,
+      "wins": 2
     },
     "per_pair": {
       "btc_jpy": {
-        "avg_net_pct": -0.0033,
-        "carried": 6,
+        "avg_net_pct": 0.3731,
+        "carried": 7,
         "ci95": [
-          -2.178,
-          2.4539
+          -1.839,
+          2.7552
         ],
         "loss_avg_pct": -2.632,
-        "median_net_pct": -1.2346,
-        "payoff": 1.497,
-        "profit_factor": 0.998,
-        "required_trades": null,
-        "sd_pct": 3.9814,
-        "sum_net_pct": -0.033,
-        "t": -0.003,
-        "t_raw": -0.0025892793586239442,
-        "trades": 10,
-        "trimmed_mean_pct": -0.2932,
-        "win_avg_pct": 3.94,
-        "win_rate": 40.0,
-        "wins": 4
+        "median_net_pct": -0.5322,
+        "payoff": 1.512,
+        "profit_factor": 1.26,
+        "required_trades": 634,
+        "sd_pct": 3.9781,
+        "sum_net_pct": 4.105,
+        "t": 0.311,
+        "t_raw": 0.3110943330569022,
+        "trades": 11,
+        "trimmed_mean_pct": 0.199,
+        "win_avg_pct": 3.98,
+        "win_rate": 45.45,
+        "wins": 5
       },
       "eth_jpy": {
         "avg_net_pct": -0.5452,
