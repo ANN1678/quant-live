@@ -82,10 +82,10 @@
     "threshold_t": 2.36,
     "trades": 24
   },
-  "generated_at": "2026-12-28T14:05:29+09:00",
+  "generated_at": "2026-12-28T15:05:50+09:00",
   "horizon_hours": 72,
   "last_run": {
-    "at": "2026-12-28T14:05:29+09:00",
+    "at": "2026-12-28T15:05:50+09:00",
     "failed_pairs": []
   },
   "legacy": {
@@ -144,8 +144,8 @@
       }
     }
   },
-  "made": 5156,
-  "made_all_models": 5176,
+  "made": 5158,
+  "made_all_models": 5178,
   "model": "tsmom-vote-v2",
   "open_positions": [
     {
@@ -188,38 +188,6 @@
     }
   ],
   "pending": [
-    {
-      "base_price": 8053158.0,
-      "confidence": null,
-      "direction": "up",
-      "id": "btc_jpy-1798174800000",
-      "made_at": "2026-12-25T15:05:16+09:00",
-      "model": "tsmom-vote-v2",
-      "pair": "btc_jpy",
-      "reason": {
-        "r14d_pct": 6.8337,
-        "r28d_pct": -18.0984,
-        "r7d_pct": 11.5441,
-        "votes": 1
-      },
-      "target_at": "2026-12-28T14:00:00+09:00"
-    },
-    {
-      "base_price": 255138.0,
-      "confidence": null,
-      "direction": "up",
-      "id": "eth_jpy-1798174800000",
-      "made_at": "2026-12-25T15:05:16+09:00",
-      "model": "tsmom-vote-v2",
-      "pair": "eth_jpy",
-      "reason": {
-        "r14d_pct": 9.1836,
-        "r28d_pct": -8.008,
-        "r7d_pct": 10.5738,
-        "votes": 1
-      },
-      "target_at": "2026-12-28T14:00:00+09:00"
-    },
     {
       "base_price": 8065775.0,
       "confidence": null,
@@ -315,69 +283,101 @@
         "votes": 1
       },
       "target_at": "2026-12-28T17:00:00+09:00"
+    },
+    {
+      "base_price": 8163574.0,
+      "confidence": null,
+      "direction": "up",
+      "id": "btc_jpy-1798189200000",
+      "made_at": "2026-12-25T19:05:16+09:00",
+      "model": "tsmom-vote-v2",
+      "pair": "btc_jpy",
+      "reason": {
+        "r14d_pct": 7.9695,
+        "r28d_pct": -17.0325,
+        "r7d_pct": 13.6394,
+        "votes": 1
+      },
+      "target_at": "2026-12-28T18:00:00+09:00"
+    },
+    {
+      "base_price": 258815.0,
+      "confidence": null,
+      "direction": "up",
+      "id": "eth_jpy-1798189200000",
+      "made_at": "2026-12-25T19:05:16+09:00",
+      "model": "tsmom-vote-v2",
+      "pair": "eth_jpy",
+      "reason": {
+        "r14d_pct": 10.3693,
+        "r28d_pct": -6.2183,
+        "r7d_pct": 12.1368,
+        "votes": 1
+      },
+      "target_at": "2026-12-28T18:00:00+09:00"
     }
   ],
   "predictions": {
     "all": {
       "down_hit_rate": 61.63,
       "down_judged": 3753,
-      "hit_rate": 58.78,
+      "hit_rate": 58.76,
       "hits": 2946,
-      "judged": 5012,
+      "judged": 5014,
       "nonoverlap_hit_rate": 52.78,
       "nonoverlap_judged": 72,
       "passed": 0,
-      "up_hit_rate": 50.28,
-      "up_judged": 1259
+      "up_hit_rate": 50.2,
+      "up_judged": 1261
     },
     "last_30d": {
-      "down_hit_rate": 49.01,
-      "down_judged": 1257,
+      "down_hit_rate": 49.08,
+      "down_judged": 1255,
       "hit_rate": 51.12,
       "hits": 732,
       "judged": 1432,
-      "nonoverlap_hit_rate": 50.0,
+      "nonoverlap_hit_rate": 45.0,
       "nonoverlap_judged": 20,
       "passed": 0,
-      "up_hit_rate": 66.29,
-      "up_judged": 175
+      "up_hit_rate": 65.54,
+      "up_judged": 177
     },
     "last_7d": {
-      "down_hit_rate": 23.9,
-      "down_judged": 159,
+      "down_hit_rate": 24.2,
+      "down_judged": 157,
       "hit_rate": 46.11,
       "hits": 154,
       "judged": 334,
       "nonoverlap_hit_rate": 33.33,
       "nonoverlap_judged": 6,
       "passed": 0,
-      "up_hit_rate": 66.29,
-      "up_judged": 175
+      "up_hit_rate": 65.54,
+      "up_judged": 177
     },
     "per_pair": {
       "btc_jpy": {
         "down_hit_rate": 59.71,
         "down_judged": 1936,
-        "hit_rate": 56.74,
+        "hit_rate": 56.72,
         "hits": 1422,
-        "judged": 2506,
+        "judged": 2507,
         "nonoverlap_hit_rate": 52.78,
         "nonoverlap_judged": 36,
         "passed": 0,
-        "up_hit_rate": 46.67,
-        "up_judged": 570
+        "up_hit_rate": 46.58,
+        "up_judged": 571
       },
       "eth_jpy": {
         "down_hit_rate": 63.68,
         "down_judged": 1817,
-        "hit_rate": 60.81,
+        "hit_rate": 60.79,
         "hits": 1524,
-        "judged": 2506,
+        "judged": 2507,
         "nonoverlap_hit_rate": 52.78,
         "nonoverlap_judged": 36,
         "passed": 0,
-        "up_hit_rate": 53.27,
-        "up_judged": 689
+        "up_hit_rate": 53.19,
+        "up_judged": 690
       }
     }
   },
